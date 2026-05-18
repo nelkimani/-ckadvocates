@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CK Mutegi Advocates – Trusted legal representation in Chuka, Kenya. Expert advocacy in Family Law, Land Law, Criminal Defense, Civil Litigation, and more. Located opposite Chuka Law Courts." />
+  <meta name="keywords" content="CK Mutegi Advocates, Chuka law firm, Carol Mutegi advocate, Kenyan lawyer, legal services Chuka, law firm Tharaka Nithi" />
+  <meta name="author" content="CK Mutegi Advocates" />
+  <meta property="og:title" content="CK Mutegi Advocates – Legal Excellence in Chuka, Kenya" />
+  <meta property="og:description" content="Professional legal representation in Chuka Town. Serving individuals and businesses across Kenya with integrity and excellence." />
+  <title>CK Mutegi Advocates | Legal Excellence in Chuka, Kenya</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --navy: #0a1628;
+      --navy-mid: #12253f;
+      --navy-light: #1a3560;
+      --gold: #c9a84c;
+      --gold-light: #e8c96e;
+      --gold-pale: #f5e6b8;
+      --white: #ffffff;
+      --off-white: #f8f6f1;
+      --charcoal: #1e2d3d;
+      --gray: #6b7a8d;
+      --light-gray: #e8edf2;
+      --text-dark: #0d1b2a;
+      --text-mid: #3a4a5c;
+      --shadow: 0 8px 40px rgba(10,22,40,0.15);
+      --shadow-gold: 0 4px 20px rgba(201,168,76,0.25);
+      --radius: 2px;
+      --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+
+    /* ── SCROLLBAR ── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--navy); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+    /* ── SELECTION ── */
+    ::selection { background: var(--gold); color: var(--navy); }
+
+    /* ── UTILITY ── */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .gold-line {
+      display: block; width: 60px; height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      margin: 16px 0 24px;
+    }
+    .gold-line.center { margin-left: auto; margin-right: auto; }
+    .section-label {
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.28em;
+      color: var(--gold);
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+    .section-title.light { color: var(--white); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 14px 32px;
+      font-family: 'Cinzel', serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+    }
+    .btn-gold::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .btn-gold:hover::after { opacity: 1; }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: var(--shadow-gold); }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.5);
+    }
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+    .btn span { position: relative; z-index: 1; }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideRight {
+      from { opacity: 0; transform: translateX(-40px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-10px); }
+    }
+    @keyframes shimmer {
+      0%   { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+    @keyframes rotateScale {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      50%       { transform: rotate(5deg) scale(1.05); }
+    }
+    @keyframes pulse-gold {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.4); }
+      50%       { box-shadow: 0 0 0 12px rgba(201,168,76,0); }
+    }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 0 24px;
+      transition: var(--transition);
+    }
+    .navbar.scrolled {
+      background: rgba(10,22,40,0.97);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 30px rgba(0,0,0,0.3);
+    }
+    .navbar-inner {
+      max-width: 1180px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 76px;
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: 12px; text-decoration: none;
+    }
+    .nav-logo-emblem {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem; font-weight: 700;
+      color: var(--navy);
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+    .nav-logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .nav-logo-name {
+      font-family: 'Cinzel', serif; font-size: 1rem;
+      font-weight: 700; color: var(--white); letter-spacing: 0.05em;
+    }
+    .nav-logo-sub {
+      font-size: 0.62rem; color: var(--gold);
+      letter-spacing: 0.2em; text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 36px; list-style: none;
+    }
+    .nav-links a {
+      font-family: 'Cinzel', serif; font-size: 0.73rem;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: rgba(255,255,255,0.8); text-decoration: none;
+      transition: color 0.3s; position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+      height: 1px; background: var(--gold);
+      transform: scaleX(0); transition: transform 0.3s; transform-origin: right;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+    .nav-cta {
+      padding: 10px 24px !important;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy) !important;
+      font-family: 'Cinzel', serif !important;
+      font-size: 0.73rem !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.1em !important;
+      text-decoration: none;
+      transition: var(--transition) !important;
+    }
+    .nav-cta:hover { transform: translateY(-2px); box-shadow: var(--shadow-gold); }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      background: none; border: none; cursor: pointer; padding: 4px;
+    }
+    .hamburger span {
+      display: block; width: 26px; height: 2px;
+      background: var(--white); transition: var(--transition);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy);
+      position: relative; overflow: hidden;
+      display: flex; align-items: center;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 70% 50%, rgba(26,53,96,0.8) 0%, transparent 60%),
+        radial-gradient(ellipse at 20% 80%, rgba(201,168,76,0.08) 0%, transparent 50%),
+        linear-gradient(135deg, #0a1628 0%, #0f2040 50%, #0a1628 100%);
+    }
+    .hero-pattern {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .hero-scales {
+      position: absolute; right: -40px; top: 50%;
+      transform: translateY(-50%);
+      width: 52vw; max-width: 640px;
+      opacity: 0.04;
+      font-size: 40vw;
+      color: var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      pointer-events: none;
+      animation: float 8s ease-in-out infinite;
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 1180px; margin: 0 auto; padding: 0 24px;
+      padding-top: 100px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(201,168,76,0.12);
+      border: 1px solid rgba(201,168,76,0.3);
+      padding: 6px 16px;
+      margin-bottom: 28px;
+      animation: fadeIn 0.8s ease both;
+    }
+    .hero-badge span {
+      font-family: 'Cinzel', serif; font-size: 0.65rem;
+      letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold);
+    }
+    .hero-badge i { font-size: 0.7rem; color: var(--gold); }
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      font-weight: 600; color: var(--white);
+      line-height: 1.1; margin-bottom: 24px;
+      animation: fadeUp 0.9s ease 0.2s both;
+    }
+    .hero-title em {
+      font-style: italic; color: var(--gold-light);
+      background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 4s linear infinite;
+    }
+    .hero-sub {
+      font-size: 1.05rem; color: rgba(255,255,255,0.7);
+      max-width: 520px; margin-bottom: 40px;
+      font-weight: 300; line-height: 1.8;
+      animation: fadeUp 0.9s ease 0.4s both;
+    }
+    .hero-ctas {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      animation: fadeUp 0.9s ease 0.6s both;
+    }
+    .hero-stats {
+      display: flex; gap: 32px; margin-top: 56px;
+      padding-top: 36px;
+      border-top: 1px solid rgba(201,168,76,0.2);
+      animation: fadeUp 0.9s ease 0.8s both;
+    }
+    .hero-stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem; font-weight: 600; color: var(--gold);
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.78rem; color: rgba(255,255,255,0.5);
+      letter-spacing: 0.08em; margin-top: 4px;
+    }
+    .hero-visual {
+      display: flex; align-items: center; justify-content: center;
+      animation: fadeIn 1.2s ease 0.5s both;
+      position: relative;
+    }
+    .hero-emblem {
+      width: 340px; height: 340px;
+      background: linear-gradient(135deg, rgba(201,168,76,0.1), rgba(201,168,76,0.03));
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .hero-emblem::before {
+      content: '';
+      position: absolute; inset: 12px;
+      border: 1px solid rgba(201,168,76,0.1);
+      border-radius: 50%;
+    }
+    .hero-emblem::after {
+      content: '';
+      position: absolute; inset: 24px;
+      border: 1px solid rgba(201,168,76,0.06);
+      border-radius: 50%;
+    }
+    .hero-emblem i {
+      font-size: 7rem; color: var(--gold);
+      opacity: 0.6; animation: float 6s ease-in-out infinite;
+    }
+    .hero-scroll {
+      position: absolute; bottom: 40px; left: 50%;
+      transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      color: rgba(255,255,255,0.4); font-size: 0.7rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      animation: fadeIn 2s ease 1.5s both;
+    }
+    .hero-scroll-line {
+      width: 1px; height: 40px;
+      background: linear-gradient(to bottom, rgba(201,168,76,0.6), transparent);
+      animation: float 2s ease-in-out infinite;
+    }
+
+    /* ── ABOUT ── */
+    .about { padding: 120px 0; background: var(--off-white); }
+    .about-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .about-visual {
+      position: relative;
+    }
+    .about-img-box {
+      width: 100%; aspect-ratio: 4/5;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      position: relative; overflow: hidden;
+    }
+    .about-img-box-inner {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 20px;
+      background:
+        linear-gradient(135deg, var(--navy-mid) 0%, var(--navy-light) 100%);
+    }
+    .about-img-box-inner i {
+      font-size: 5rem; color: rgba(201,168,76,0.3);
+    }
+    .about-img-box-inner p {
+      font-family: 'Cinzel', serif; font-size: 0.7rem;
+      letter-spacing: 0.2em; color: rgba(255,255,255,0.3);
+    }
+    .about-accent-card {
+      position: absolute; bottom: -24px; right: -24px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      padding: 28px 32px;
+      min-width: 200px;
+    }
+    .about-accent-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem; font-weight: 700; color: var(--navy);
+      line-height: 1;
+    }
+    .about-accent-label {
+      font-size: 0.75rem; color: var(--navy); font-weight: 600;
+      letter-spacing: 0.06em; margin-top: 4px;
+    }
+    .about-text p {
+      color: var(--text-mid); margin-bottom: 20px;
+      font-size: 1.02rem; line-height: 1.85;
+    }
+    .about-pillars {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px;
+    }
+    .about-pillar {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 16px; background: var(--white);
+      border-left: 3px solid var(--gold);
+    }
+    .about-pillar i { color: var(--gold); font-size: 1.1rem; margin-top: 2px; flex-shrink: 0; }
+    .about-pillar-text strong {
+      display: block; font-size: 0.85rem; font-weight: 600;
+      color: var(--navy); margin-bottom: 2px;
+    }
+    .about-pillar-text span { font-size: 0.78rem; color: var(--gray); }
+
+    /* ── PARTNER ── */
+    .partner { padding: 120px 0; background: var(--navy); position: relative; overflow: hidden; }
+    .partner-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 80% 20%, rgba(201,168,76,0.06) 0%, transparent 50%),
+        radial-gradient(ellipse at 20% 80%, rgba(26,53,96,0.5) 0%, transparent 50%);
+    }
+    .partner-inner {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1fr 1.4fr; gap: 80px; align-items: center;
+    }
+    .partner-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.2);
+      padding: 48px 40px; text-align: center;
+      position: relative;
+    }
+    .partner-card::before {
+      content: '';
+      position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 80px; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+    .partner-photo {
+      width: 160px; height: 160px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 24px;
+      border: 3px solid var(--gold);
+      padding: 3px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      box-shadow: 0 0 0 6px rgba(201,168,76,0.1);
+      animation: pulse-gold 3s ease-in-out infinite;
+    }
+    .partner-photo img {
+      width: 100%; height: 100%;
+      border-radius: 50%; object-fit: cover; object-position: top center;
+    }
+    .partner-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem; font-weight: 600; color: var(--white);
+      margin-bottom: 6px;
+    }
+    .partner-title {
+      font-family: 'Cinzel', serif; font-size: 0.7rem;
+      letter-spacing: 0.18em; color: var(--gold);
+      text-transform: uppercase; margin-bottom: 20px;
+    }
+    .partner-quals {
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .partner-qual {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.82rem; color: rgba(255,255,255,0.65);
+      justify-content: center;
+    }
+    .partner-qual i { color: var(--gold); font-size: 0.7rem; }
+    .partner-bio .section-title { margin-bottom: 8px; }
+    .partner-bio p {
+      color: rgba(255,255,255,0.7); font-size: 1rem;
+      line-height: 1.85; margin-bottom: 20px;
+    }
+    .partner-quote {
+      background: rgba(201,168,76,0.08);
+      border-left: 3px solid var(--gold);
+      padding: 20px 24px; margin-top: 32px;
+    }
+    .partner-quote p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem; font-style: italic;
+      color: var(--gold-light) !important; margin: 0 !important;
+    }
+
+    /* ── PRACTICE AREAS ── */
+    .practice { padding: 120px 0; background: var(--white); }
+    .practice-header { text-align: center; margin-bottom: 64px; }
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px; background: var(--light-gray);
+    }
+    .practice-card {
+      background: var(--white); padding: 40px 32px;
+      transition: var(--transition); position: relative; overflow: hidden;
+      cursor: default;
+    }
+    .practice-card::before {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      transform: scaleX(0); transition: transform 0.4s; transform-origin: left;
+    }
+    .practice-card:hover { background: var(--navy); transform: translateY(-4px); }
+    .practice-card:hover::before { transform: scaleX(1); }
+    .practice-card:hover .practice-icon { color: var(--gold); }
+    .practice-card:hover .practice-name { color: var(--white); }
+    .practice-card:hover .practice-desc { color: rgba(255,255,255,0.6); }
+    .practice-icon {
+      font-size: 2rem; color: var(--navy-light);
+      margin-bottom: 20px; transition: color 0.4s;
+    }
+    .practice-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem; font-weight: 600; color: var(--navy);
+      margin-bottom: 12px; transition: color 0.4s;
+    }
+    .practice-desc {
+      font-size: 0.88rem; color: var(--text-mid);
+      line-height: 1.75; transition: color 0.4s;
+    }
+
+    /* ── WHY CHOOSE US ── */
+    .why { padding: 120px 0; background: var(--charcoal); position: relative; overflow: hidden; }
+    .why::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(201,168,76,0.08) 0%, transparent 60%);
+    }
+    .why-header { text-align: center; margin-bottom: 72px; position: relative; z-index: 1; }
+    .why-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+      position: relative; z-index: 1;
+    }
+    .why-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 40px 32px;
+      transition: var(--transition); position: relative;
+    }
+    .why-card:hover {
+      border-color: rgba(201,168,76,0.3);
+      background: rgba(201,168,76,0.05);
+      transform: translateY(-4px);
+    }
+    .why-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem; font-weight: 600;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1; margin-bottom: 8px;
+    }
+    .why-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem; font-weight: 600; color: var(--white);
+      margin-bottom: 12px;
+    }
+    .why-desc { font-size: 0.88rem; color: rgba(255,255,255,0.55); line-height: 1.75; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { padding: 120px 0; background: var(--off-white); }
+    .test-header { text-align: center; margin-bottom: 64px; }
+    .test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .test-card {
+      background: var(--white); padding: 36px 32px;
+      border-top: 3px solid var(--gold);
+      box-shadow: var(--shadow);
+      position: relative; transition: var(--transition);
+    }
+    .test-card:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0,0,0,0.12); }
+    .test-quote-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 5rem; color: var(--gold); opacity: 0.2;
+      line-height: 0.8; margin-bottom: 16px;
+    }
+    .test-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem; font-style: italic;
+      color: var(--text-mid); line-height: 1.7; margin-bottom: 28px;
+    }
+    .test-author { display: flex; align-items: center; gap: 14px; }
+    .test-avatar {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cinzel', serif; font-size: 1rem; color: var(--gold);
+      flex-shrink: 0;
+    }
+    .test-author-name {
+      font-weight: 600; font-size: 0.9rem; color: var(--navy);
+    }
+    .test-author-loc {
+      font-size: 0.78rem; color: var(--gray); margin-top: 2px;
+    }
+    .test-stars { color: var(--gold); font-size: 0.75rem; letter-spacing: 2px; }
+
+    /* ── CONTACT ── */
+    .contact { padding: 120px 0; background: var(--navy); position: relative; overflow: hidden; }
+    .contact-bg {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .contact-inner {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px;
+    }
+    .contact-info .section-title { margin-bottom: 8px; }
+    .contact-info > p {
+      color: rgba(255,255,255,0.6); margin-bottom: 48px; font-size: 1rem; line-height: 1.8;
+    }
+    .contact-details { display: flex; flex-direction: column; gap: 24px; }
+    .contact-detail {
+      display: flex; align-items: flex-start; gap: 16px;
+    }
+    .contact-detail-icon {
+      width: 48px; height: 48px; flex-shrink: 0;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid rgba(201,168,76,0.2);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 1rem;
+    }
+    .contact-detail-label {
+      font-family: 'Cinzel', serif; font-size: 0.65rem;
+      letter-spacing: 0.2em; color: var(--gold);
+      text-transform: uppercase; margin-bottom: 4px;
+    }
+    .contact-detail-value {
+      color: rgba(255,255,255,0.85); font-size: 0.95rem;
+    }
+    .contact-detail-value a {
+      color: rgba(255,255,255,0.85); text-decoration: none;
+      transition: color 0.3s;
+    }
+    .contact-detail-value a:hover { color: var(--gold); }
+    .map-placeholder {
+      margin-top: 36px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.15);
+      height: 180px;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 12px;
+      color: rgba(255,255,255,0.3);
+    }
+    .map-placeholder i { font-size: 2rem; color: var(--gold); opacity: 0.5; }
+    .map-placeholder a {
+      font-size: 0.78rem; color: var(--gold); text-decoration: none;
+      letter-spacing: 0.1em; font-family: 'Cinzel', serif;
+    }
+    .contact-form { display: flex; flex-direction: column; gap: 20px; }
+    .form-group { display: flex; flex-direction: column; gap: 8px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-label {
+      font-family: 'Cinzel', serif; font-size: 0.65rem;
+      letter-spacing: 0.2em; color: var(--gold);
+      text-transform: uppercase;
+    }
+    .form-input, .form-textarea {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 14px 18px;
+      color: var(--white);
+      font-family: 'Jost', sans-serif; font-size: 0.95rem;
+      transition: border-color 0.3s, background 0.3s;
+      outline: none; resize: none;
+      -webkit-appearance: none;
+    }
+    .form-input:focus, .form-textarea:focus {
+      border-color: var(--gold);
+      background: rgba(201,168,76,0.05);
+    }
+    .form-input::placeholder, .form-textarea::placeholder {
+      color: rgba(255,255,255,0.3);
+    }
+    .form-textarea { min-height: 120px; }
+    .form-msg {
+      font-size: 0.82rem; margin-top: 8px; display: none;
+    }
+    .form-msg.success { color: #4ade80; display: block; }
+    .form-msg.error { color: #f87171; display: block; }
+
+    /* ── FOOTER ── */
+    .footer { background: #060e1a; padding: 80px 0 0; }
+    .footer-inner {
+      display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr; gap: 48px;
+      padding-bottom: 64px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .footer-brand p {
+      color: rgba(255,255,255,0.45); font-size: 0.88rem;
+      line-height: 1.8; margin: 20px 0 28px; max-width: 300px;
+    }
+    .footer-socials { display: flex; gap: 12px; }
+    .footer-social {
+      width: 38px; height: 38px;
+      border: 1px solid rgba(255,255,255,0.1);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.4); font-size: 0.85rem;
+      text-decoration: none; transition: var(--transition);
+    }
+    .footer-social:hover {
+      border-color: var(--gold); color: var(--gold);
+      background: rgba(201,168,76,0.08);
+    }
+    .footer-col h4 {
+      font-family: 'Cinzel', serif; font-size: 0.72rem;
+      letter-spacing: 0.2em; color: var(--gold);
+      text-transform: uppercase; margin-bottom: 20px;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a {
+      color: rgba(255,255,255,0.45); font-size: 0.88rem;
+      text-decoration: none; transition: color 0.3s;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .footer-links a::before {
+      content: '—'; color: var(--gold); opacity: 0; font-size: 0.7rem;
+      transition: opacity 0.3s;
+    }
+    .footer-links a:hover { color: var(--gold-light); }
+    .footer-links a:hover::before { opacity: 1; }
+    .footer-bottom {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 24px 0; flex-wrap: wrap; gap: 12px;
+    }
+    .footer-copy {
+      font-size: 0.8rem; color: rgba(255,255,255,0.25);
+    }
+    .footer-copy span { color: var(--gold); }
+    .footer-disclaimer {
+      font-size: 0.75rem; color: rgba(255,255,255,0.2);
+    }
+
+    /* ── WHATSAPP FLOAT ── */
+    .whatsapp-float {
+      position: fixed; bottom: 32px; right: 32px; z-index: 999;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 1.6rem;
+      text-decoration: none; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: var(--transition);
+      animation: pulse-gold 3s ease-in-out infinite;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.12);
+      box-shadow: 0 8px 32px rgba(37,211,102,0.5);
+    }
+    .whatsapp-tooltip {
+      position: absolute; right: 70px; top: 50%;
+      transform: translateY(-50%);
+      background: var(--navy);
+      color: white; font-size: 0.78rem;
+      padding: 6px 12px; white-space: nowrap;
+      border: 1px solid rgba(201,168,76,0.2);
+      opacity: 0; transition: opacity 0.3s; pointer-events: none;
+    }
+    .whatsapp-float:hover .whatsapp-tooltip { opacity: 1; }
+
+    /* ── DIVIDER ── */
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.3;
+    }
+
+    /* ── MOBILE MENU ── */
+    .mobile-menu {
+      position: fixed; inset: 0; z-index: 999;
+      background: var(--navy);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 32px;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    .mobile-menu.open { transform: translateX(0); }
+    .mobile-menu a {
+      font-family: 'Cinzel', serif; font-size: 1.1rem;
+      letter-spacing: 0.15em; color: rgba(255,255,255,0.8);
+      text-decoration: none; transition: color 0.3s;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-close {
+      position: absolute; top: 24px; right: 24px;
+      background: none; border: none; color: white;
+      font-size: 1.8rem; cursor: pointer;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr; gap: 48px; padding-top: 120px; }
+      .hero-visual { display: none; }
+      .about-inner { grid-template-columns: 1fr; }
+      .about-visual { display: none; }
+      .partner-inner { grid-template-columns: 1fr; gap: 48px; }
+      .partner-card { max-width: 400px; margin: 0 auto; }
+      .practice-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .test-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-inner { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .practice-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .test-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 20px; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .about-pillars { grid-template-columns: 1fr; }
+      .hero-ctas { flex-direction: column; }
+      .hero-ctas .btn { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#home" class="nav-logo">
+      <div class="nav-logo-emblem">CK</div>
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">CK Mutegi Advocates</span>
+        <span class="nav-logo-sub">Advocates of the High Court of Kenya</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#partner">Our Team</a></li>
+      <li><a href="#practice">Practice Areas</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Book Consultation</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── MOBILE MENU ── -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#about" class="mob-link">About</a>
+  <a href="#partner" class="mob-link">Our Team</a>
+  <a href="#practice" class="mob-link">Practice Areas</a>
+  <a href="#why" class="mob-link">Why Choose Us</a>
+  <a href="#testimonials" class="mob-link">Testimonials</a>
+  <a href="#contact" class="mob-link">Contact</a>
+  <a href="tel:+254712262432" class="btn btn-gold"><span>Call Now</span></a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-scales"><i class="fas fa-balance-scale"></i></div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <i class="fas fa-gavel"></i>
+        <span>Advocates of the High Court of Kenya</span>
+      </div>
+      <h1 class="hero-title">
+        Trusted Legal<br/>Representation<br/>in <em>Chuka</em>
+      </h1>
+      <p class="hero-sub">
+        Delivering professional, principled, and client-centered legal services 
+        with integrity, confidentiality, and unwavering commitment to justice 
+        across Kenya and beyond.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-gold"><span>Book a Consultation</span> <i class="fas fa-arrow-right"></i></a>
+        <a href="tel:+254712262432" class="btn btn-outline"><i class="fas fa-phone"></i> <span>0712 262 432</span></a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">100%</div>
+          <div class="hero-stat-label">Client Commitment</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">9+</div>
+          <div class="hero-stat-label">Practice Areas</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">⚖️</div>
+          <div class="hero-stat-label">Legal Excellence</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-emblem">
+        <i class="fas fa-balance-scale"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-visual reveal">
+        <div class="about-img-box">
+          <div class="about-img-box-inner">
+            <i class="fas fa-landmark"></i>
+            <p>Chuka Law Courts</p>
+          </div>
+        </div>
+        <div class="about-accent-card">
+          <div class="about-accent-num">Est.</div>
+          <div class="about-accent-label">Modern Legal Practice</div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="section-label">About the Firm</span>
+        <div class="gold-line"></div>
+        <h2 class="section-title">A Modern, Client-Centered Law Firm Rooted in Chuka</h2>
+        <p style="margin-top:24px;">
+          CK Mutegi Advocates is a distinguished law firm based in Chuka Town, 
+          Tharaka-Nithi County, strategically located opposite the Chuka Law Courts — 
+          placing us at the very heart of legal proceedings in the region.
+        </p>
+        <p>
+          We serve individuals, families, businesses, and institutions with a full 
+          spectrum of legal services, combining deep local knowledge with professional 
+          legal expertise to deliver outcomes that truly matter to our clients.
+        </p>
+        <p>
+          Our practice is built on the pillars of justice, confidentiality, 
+          professionalism, and accessibility. Whether navigating family disputes, 
+          land matters, or commercial transactions, we bring strategic clarity and 
+          compassionate counsel to every case.
+        </p>
+        <div class="about-pillars">
+          <div class="about-pillar">
+            <i class="fas fa-shield-alt"></i>
+            <div class="about-pillar-text">
+              <strong>Integrity First</strong>
+              <span>Ethical practice in all we do</span>
+            </div>
+          </div>
+          <div class="about-pillar">
+            <i class="fas fa-lock"></i>
+            <div class="about-pillar-text">
+              <strong>Confidentiality</strong>
+              <span>Your matters remain private</span>
+            </div>
+          </div>
+          <div class="about-pillar">
+            <i class="fas fa-users"></i>
+            <div class="about-pillar-text">
+              <strong>Client-Centered</strong>
+              <span>Your interests, our priority</span>
+            </div>
+          </div>
+          <div class="about-pillar">
+            <i class="fas fa-map-marker-alt"></i>
+            <div class="about-pillar-text">
+              <strong>Prime Location</strong>
+              <span>Opposite Chuka Law Courts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ── MANAGING PARTNER ── -->
+<section class="partner" id="partner">
+  <div class="partner-bg"></div>
+  <div class="container">
+    <div class="partner-inner">
+      <div class="partner-card reveal">
+        <div class="partner-photo">
+          <img src="carol-mutegi.jpg" alt="Carol Mutegi – Managing Partner, CK Mutegi Advocates" />
+        </div>
+        <div class="partner-name">Carol Mutegi</div>
+        <div class="partner-title">Managing Partner</div>
+        <div style="margin-bottom:20px;">
+          <div class="test-stars">★ ★ ★ ★ ★</div>
+        </div>
+        <div class="partner-quals">
+          <div class="partner-qual">
+            <i class="fas fa-graduation-cap"></i>
+            Bachelor of Laws (LL.B)
+          </div>
+          <div class="partner-qual">
+            <i class="fas fa-certificate"></i>
+            Post Graduate Diploma – Kenya School of Law
+          </div>
+          <div class="partner-qual">
+            <i class="fas fa-gavel"></i>
+            Advocate of the High Court of Kenya
+          </div>
+        </div>
+      </div>
+
+      <div class="partner-bio reveal">
+        <span class="section-label">Managing Partner</span>
+        <div class="gold-line"></div>
+        <h2 class="section-title light">Carol Mutegi, Advocate</h2>
+        <p style="margin-top:24px;">
+          Carol Mutegi is the founding and managing partner of CK Mutegi Advocates, 
+          an Advocate of the High Court of Kenya holding a Bachelor of Laws (LL.B) 
+          degree and a Post Graduate Diploma from the prestigious Kenya School of Law.
+        </p>
+        <p>
+          With a reputation built on meticulous legal reasoning, unwavering client 
+          dedication, and a profound understanding of Kenyan law, Carol has established 
+          herself as a trusted legal voice in Chuka and the wider Tharaka-Nithi region.
+        </p>
+        <p>
+          She brings particular expertise in land and property law, family matters, 
+          civil litigation, and succession — areas that directly impact the everyday 
+          lives of the communities she serves. Her approach combines rigorous legal 
+          strategy with genuine empathy and clear communication.
+        </p>
+        <div class="partner-quote">
+          <p>"Justice is not merely a legal obligation — it is a profound human right 
+          that I am privileged to help my clients pursue every single day."</p>
+        </div>
+        <div style="margin-top:32px;">
+          <a href="tel:+254712262432" class="btn btn-gold"><span>Consult With Carol</span> <i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRACTICE AREAS ── -->
+<section class="practice" id="practice">
+  <div class="container">
+    <div class="practice-header reveal">
+      <span class="section-label">Our Expertise</span>
+      <div class="gold-line center"></div>
+      <h2 class="section-title">Practice Areas</h2>
+      <p style="color:var(--text-mid);max-width:560px;margin:16px auto 0;font-size:1rem;">
+        Comprehensive legal representation across the full spectrum of civil, 
+        commercial, and personal legal matters.
+      </p>
+    </div>
+    <div class="practice-grid">
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-heart"></i></div>
+        <div class="practice-name">Family Law</div>
+        <div class="practice-desc">Expert counsel in matrimonial disputes, divorce proceedings, child custody, adoption, and domestic matters — handled with sensitivity and discretion.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-map"></i></div>
+        <div class="practice-name">Land & Property Law</div>
+        <div class="practice-desc">Comprehensive legal services for land transactions, title disputes, conveyancing, and property registration across Kenya.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-shield-alt"></i></div>
+        <div class="practice-name">Criminal Defense</div>
+        <div class="practice-desc">Vigorous representation in criminal proceedings, bail applications, appeals, and ensuring your constitutional rights are protected at every stage.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-balance-scale"></i></div>
+        <div class="practice-name">Civil Litigation</div>
+        <div class="practice-desc">Strategic advocacy in civil disputes, tort claims, debt recovery, injunctions, and all High Court and subordinate court proceedings.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-scroll"></i></div>
+        <div class="practice-name">Succession & Probate</div>
+        <div class="practice-desc">Guidance through estate administration, grant of letters of administration, probate proceedings, and inheritance matters.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-briefcase"></i></div>
+        <div class="practice-name">Employment Law</div>
+        <div class="practice-desc">Representation for employees and employers in unfair dismissal, wrongful termination, workplace disputes, and labor compliance.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-building"></i></div>
+        <div class="practice-name">Business & Commercial Law</div>
+        <div class="practice-desc">Legal support for business formation, corporate governance, regulatory compliance, and commercial dispute resolution.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-file-contract"></i></div>
+        <div class="practice-name">Contract Drafting</div>
+        <div class="practice-desc">Professional drafting, review, and negotiation of contracts — from simple agreements to complex commercial instruments.</div>
+      </div>
+      <div class="practice-card reveal">
+        <div class="practice-icon"><i class="fas fa-comments"></i></div>
+        <div class="practice-name">Legal Consultation</div>
+        <div class="practice-desc">Accessible, practical legal advice tailored to your specific circumstances — whether personal, business, or procedural.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY CHOOSE US ── -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="why-header reveal">
+      <span class="section-label" style="color:var(--gold)">Why Choose Us</span>
+      <div class="gold-line center"></div>
+      <h2 class="section-title light">Legal Excellence You Can Trust</h2>
+      <p style="color:rgba(255,255,255,0.5);max-width:540px;margin:16px auto 0;">
+        At CK Mutegi Advocates, we combine legal expertise with genuine commitment 
+        to your best outcome.
+      </p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-num">01</div>
+        <div class="why-label">Client-Focused Representation</div>
+        <div class="why-desc">Every case receives our full attention and personalized strategy. We treat your legal matter as if it were our own, delivering tailored solutions that serve your unique needs.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">02</div>
+        <div class="why-label">Professional Legal Advice</div>
+        <div class="why-desc">Backed by formal legal training from the Kenya School of Law, we provide advice that is current, accurate, and grounded in sound legal principles.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">03</div>
+        <div class="why-label">Timely Communication</div>
+        <div class="why-desc">We believe in transparent, proactive updates. You will always know where your case stands, with prompt responses and regular progress reports.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">04</div>
+        <div class="why-label">Strategic Litigation Support</div>
+        <div class="why-desc">From filing to judgment, our litigation support is meticulous, well-prepared, and strategically sound — maximizing your position at every stage.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">05</div>
+        <div class="why-label">Absolute Confidentiality</div>
+        <div class="why-desc">Your personal and legal information is handled with the strictest professional discretion, in full compliance with advocate-client privilege and ethical obligations.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">06</div>
+        <div class="why-label">Accessible Location</div>
+        <div class="why-desc">Strategically located opposite the Chuka Law Courts in Chuka Town, next to MESSACO Building — making legal access seamless and convenient for all our clients.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="test-header reveal">
+      <span class="section-label">Testimonials</span>
+      <div class="gold-line center"></div>
+      <h2 class="section-title">What Our Clients Say</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card reveal">
+        <div class="test-quote-mark">"</div>
+        <div class="test-text">Carol handled my land dispute with exceptional professionalism. She understood the local context perfectly and secured a favorable outcome in record time. I cannot recommend CK Mutegi Advocates highly enough.</div>
+        <div class="test-author">
+          <div class="test-avatar">JM</div>
+          <div>
+            <div class="test-author-name">James Mwenda</div>
+            <div class="test-author-loc">Land Matter – Tharaka-Nithi County</div>
+            <div class="test-stars">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <div class="test-quote-mark">"</div>
+        <div class="test-text">Going through a divorce is never easy, but Advocate Mutegi made the process as smooth as possible. Her empathy, expertise, and clear explanations at every step gave me the confidence I needed.</div>
+        <div class="test-author">
+          <div class="test-avatar">SW</div>
+          <div>
+            <div class="test-author-name">Sarah Wanjiru</div>
+            <div class="test-author-loc">Family Law – Nairobi</div>
+            <div class="test-stars">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <div class="test-quote-mark">"</div>
+        <div class="test-text">When I needed succession matters sorted after my father's passing, CK Mutegi Advocates handled everything with care and efficiency. Their knowledge of probate law saved us so much time and stress.</div>
+        <div class="test-author">
+          <div class="test-avatar">PK</div>
+          <div>
+            <div class="test-author-name">Peter Kimani</div>
+            <div class="test-author-loc">Succession & Probate – Chuka</div>
+            <div class="test-stars">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ── CONTACT ── -->
+<section class="contact" id="contact">
+  <div class="contact-bg"></div>
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info reveal">
+        <span class="section-label">Get In Touch</span>
+        <div class="gold-line"></div>
+        <h2 class="section-title light">Schedule Your Consultation</h2>
+        <p>
+          We are ready to hear your case and provide the professional guidance 
+          you deserve. Reach out today to speak with Advocate Carol Mutegi.
+        </p>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="contact-detail-label">Phone / WhatsApp</div>
+              <div class="contact-detail-value">
+                <a href="tel:+254712262432">0712 262 432</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="contact-detail-label">Office Location</div>
+              <div class="contact-detail-value">
+                Opposite Chuka Law Courts,<br/>
+                Next to MESSACO Building,<br/>
+                Chuka Town, Tharaka-Nithi County
+              </div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <div class="contact-detail-label">Office Hours</div>
+              <div class="contact-detail-value">
+                Monday – Friday: 8:00 AM – 5:00 PM<br/>
+                Saturday: By Appointment
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <i class="fas fa-map-marked-alt"></i>
+          <span style="color:rgba(255,255,255,0.4);font-size:0.82rem;">Chuka Town, Opposite Chuka Law Courts</span>
+          <a href="https://maps.google.com/?q=Chuka+Law+Courts,+Chuka,+Kenya" target="_blank" rel="noopener">
+            <i class="fas fa-external-link-alt"></i> Open in Google Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(201,168,76,0.15);padding:48px 40px;">
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:white;margin-bottom:8px;">Send a Message</h3>
+          <p style="color:rgba(255,255,255,0.5);font-size:0.88rem;margin-bottom:32px;">We typically respond within one business day.</p>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fname">Full Name</label>
+                <input class="form-input" id="fname" name="fname" type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="fphone">Phone Number</label>
+                <input class="form-input" id="fphone" name="fphone" type="tel" placeholder="07XX XXX XXX" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="femail">Email Address</label>
+              <input class="form-input" id="femail" name="femail" type="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fsubject">Legal Matter</label>
+              <input class="form-input" id="fsubject" name="fsubject" type="text" placeholder="e.g. Land dispute, Family matter…" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fmessage">Your Message</label>
+              <textarea class="form-textarea" id="fmessage" name="fmessage" placeholder="Briefly describe your legal matter…" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;">
+              <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-msg" id="formMsg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo" style="margin-bottom:4px;">
+          <div class="nav-logo-emblem">CK</div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">CK Mutegi Advocates</span>
+            <span class="nav-logo-sub">Advocates · Chuka, Kenya</span>
+          </div>
+        </a>
+        <p>Providing trusted, professional legal representation in Chuka Town and across Kenya. Justice, integrity, and excellence — delivered personally.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://wa.me/254712262432" class="footer-social" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="footer-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About the Firm</a>
+          <a href="#partner">Our Team</a>
+          <a href="#practice">Practice Areas</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Practice Areas</h4>
+        <div class="footer-links">
+          <a href="#practice">Family Law</a>
+          <a href="#practice">Land & Property</a>
+          <a href="#practice">Criminal Defense</a>
+          <a href="#practice">Civil Litigation</a>
+          <a href="#practice">Succession & Probate</a>
+          <a href="#practice">Business Law</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-links">
+          <a href="tel:+254712262432"><i class="fas fa-phone" style="color:var(--gold);width:14px;"></i> 0712 262 432</a>
+          <a href="https://wa.me/254712262432"><i class="fab fa-whatsapp" style="color:var(--gold);width:14px;"></i> WhatsApp Us</a>
+        </div>
+        <p style="color:rgba(255,255,255,0.35);font-size:0.82rem;margin-top:16px;line-height:1.7;">
+          Opposite Chuka Law Courts,<br/>
+          Next to MESSACO Building,<br/>
+          Chuka Town, Tharaka-Nithi
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        &copy; 2025 <span>CK Mutegi Advocates</span>. All rights reserved.
+      </div>
+      <div class="footer-disclaimer">
+        Advocate of the High Court of Kenya · LSK Member
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ── WHATSAPP FLOAT ── -->
+<a href="https://wa.me/254712262432?text=Hello%20CK%20Mutegi%20Advocates%2C%20I%20would%20like%20to%20book%20a%20legal%20consultation."
+   class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <div class="whatsapp-tooltip">Chat on WhatsApp</div>
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+  // ── NAVBAR SCROLL ──
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+  navbar.classList.toggle('scrolled', window.scrollY > 50);
+
+  // ── HAMBURGER MENU ──
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileClose = document.getElementById('mobileClose');
+
+  hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  document.querySelectorAll('.mob-link, .mobile-menu .btn').forEach(link => {
+    link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  });
+
+  // ── SCROLL REVEAL ──
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  reveals.forEach(el => revealObserver.observe(el));
+
+  // ── CONTACT FORM ──
+  const form = document.getElementById('contactForm');
+  const formMsg = document.getElementById('formMsg');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('fname').value.trim();
+    const phone = document.getElementById('fphone').value.trim();
+    const message = document.getElementById('fmessage').value.trim();
+
+    if (!name || !phone) {
+      formMsg.textContent = 'Please fill in your name and phone number.';
+      formMsg.className = 'form-msg error';
+      return;
+    }
+
+    // Build WhatsApp message
+    const subject = document.getElementById('fsubject').value.trim();
+    const email = document.getElementById('femail').value.trim();
+    const wa = `Hello CK Mutegi Advocates,%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}${email ? '%0AEmail: ' + encodeURIComponent(email) : ''}${subject ? '%0AMatter: ' + encodeURIComponent(subject) : ''}${message ? '%0A%0AMessage: ' + encodeURIComponent(message) : ''}`;
+
+    formMsg.textContent = '✓ Message received! We will contact you shortly.';
+    formMsg.className = 'form-msg success';
+    form.reset();
+
+    setTimeout(() => {
+      window.open(`https://wa.me/254712262432?text=${wa}`, '_blank');
+    }, 800);
+  });
+
+  // ── SMOOTH SCROLL ──
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 76;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
